@@ -5,10 +5,13 @@
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
+
+    <!-- Identificación del proyecto -->
     <groupId>cl.duoc.forge</groupId>
     <artifactId>forge-pc-solutions</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <!-- Configuración de Java y JavaFX -->
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -17,18 +20,21 @@
 
     <dependencies>
 
+        <!-- Componentes gráficos de JavaFX -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
             <version>${javafx.version}</version>
         </dependency>
 
+        <!-- Permite cargar las interfaces desde archivos FXML -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
             <version>${javafx.version}</version>
         </dependency>
 
+        <!-- Permite conectar Java con MySQL mediante JDBC -->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
@@ -39,10 +45,18 @@
 
     <build>
         <plugins>
+
+            <!-- Permite ejecutar la aplicación JavaFX desde Maven -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
+
+                <!-- Define la clase principal de FORGE -->
+                <configuration>
+                    <mainClass>cl.duoc.forge.ForgeApplication</mainClass>
+                </configuration>
+
             </plugin>
 
         </plugins>
