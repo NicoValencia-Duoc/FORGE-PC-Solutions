@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.forge.controller.ClienteFormularioController"
+            prefWidth="560" prefHeight="560" stylesheets="@../css/forge.css">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <top>
+        <Label fx:id="lblTitulo" text="Nuevo cliente" styleClass="titulo">
+            <BorderPane.margin><Insets bottom="12"/></BorderPane.margin>
+        </Label>
+    </top>
+    <!-- El desplazamiento conserva accesibles todos los campos. -->
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <content>
+                <VBox spacing="12">
+                    <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+                    <!-- El controlador informa el modo de registro. -->
+                    <Label fx:id="lblInformacion" text="" wrapText="true" visible="false" managed="false"/>
+                    <!-- ID y fecha son de solo lectura. -->
+                    <GridPane hgap="8" vgap="8">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="130" prefWidth="150"/>
+                            <ColumnConstraints hgrow="ALWAYS" fillWidth="true"/>
+                        </columnConstraints>
+                        <Label text="ID:" GridPane.rowIndex="0"/>
+                        <TextField fx:id="txtId" editable="false" text="Automático" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                        <Label text="Nombre:" GridPane.rowIndex="1"/>
+                        <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <Label text="Apellido:" GridPane.rowIndex="2"/>
+                        <TextField fx:id="txtApellido" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                        <Label text="RUT:" GridPane.rowIndex="3"/>
+                        <TextField fx:id="txtRut" promptText="Ej. 1000005-K" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                        <Label text="Correo:" GridPane.rowIndex="4"/>
+                        <TextField fx:id="txtCorreo" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                        <Label text="Teléfono:" GridPane.rowIndex="5"/>
+                        <TextField fx:id="txtTelefono" promptText="9 dígitos" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+                        <Label text="Dirección:" GridPane.rowIndex="6"/>
+                        <TextArea fx:id="txtDireccion" wrapText="true" prefRowCount="2" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+                        <Label text="Fecha de registro:" GridPane.rowIndex="7"/>
+                        <TextField fx:id="txtFechaRegistro" editable="false" text="Automática" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+                    </GridPane>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <!-- Las acciones permanecen fuera del contenido desplazable. -->
+    <bottom>
+        <VBox spacing="8">
+            <BorderPane.margin><Insets top="12"/></BorderPane.margin>
+            <HBox spacing="8" alignment="CENTER_RIGHT">
+                <Button fx:id="btnCancelar" text="Cancelar" onAction="#cancelar" cancelButton="true"/>
+                <Button fx:id="btnGuardar" text="Registrar" onAction="#guardarCliente" disable="true" defaultButton="true"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>

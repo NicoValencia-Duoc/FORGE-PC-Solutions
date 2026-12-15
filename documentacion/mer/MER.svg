@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060">
+<rect width="1440" height="1060" fill="#f5f7fa"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#172b40}.mono{font-family:DejaVu Sans Mono,monospace}.muted{fill:#526477}</style>
+<text x="48" y="53" font-size="30" font-weight="700" class="">FORGE / MODELO ENTIDAD–RELACIÓN</text>
+<text x="48" y="84" font-size="18" font-weight="400" class="muted">07.08 R00  •  forge_pc_solutions  •  ER01  •  MySQL 8.4 / InnoDB</text>
+<rect x="48" y="125" width="570" height="447" rx="8" fill="#ffffff" stroke="#9aaaba"/>
+<rect x="48" y="125" width="570" height="50" rx="8" fill="#e0e9f2" stroke="none"/>
+<text x="66" y="156" font-size="21" font-weight="700" class="">DB01  /  clientes</text>
+<text x="66" y="201" font-size="13" font-weight="700" class="muted">Clave</text>
+<text x="130" y="201" font-size="13" font-weight="700" class="muted">Columna</text>
+<text x="368" y="201" font-size="13" font-weight="700" class="muted">Tipo SQL</text>
+<text x="548" y="201" font-size="13" font-weight="700" class="muted">NULL</text>
+<rect x="56" y="207" width="554" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="66" y="226" font-size="13" font-weight="700" class="muted">PK</text>
+<text x="130" y="226" font-size="16" font-weight="500" class="mono">id</text>
+<text x="368" y="226" font-size="15" font-weight="400" class="mono">INT</text>
+<text x="548" y="226" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="261" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="261" font-size="16" font-weight="500" class="mono">nombre</text>
+<text x="368" y="261" font-size="15" font-weight="400" class="mono">VARCHAR(50)</text>
+<text x="548" y="261" font-size="13" font-weight="600" class="">NO</text>
+<rect x="56" y="277" width="554" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="66" y="296" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="296" font-size="16" font-weight="500" class="mono">apellido</text>
+<text x="368" y="296" font-size="15" font-weight="400" class="mono">VARCHAR(50)</text>
+<text x="548" y="296" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="331" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="331" font-size="16" font-weight="500" class="mono">correo</text>
+<text x="368" y="331" font-size="15" font-weight="400" class="mono">VARCHAR(100)</text>
+<text x="548" y="331" font-size="13" font-weight="600" class="">NO</text>
+<rect x="56" y="347" width="554" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="66" y="366" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="366" font-size="16" font-weight="500" class="mono">telefono</text>
+<text x="368" y="366" font-size="15" font-weight="400" class="mono">CHAR(9)</text>
+<text x="548" y="366" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="401" font-size="13" font-weight="700" class="muted">UQ</text>
+<text x="130" y="401" font-size="16" font-weight="500" class="mono">rut</text>
+<text x="368" y="401" font-size="15" font-weight="400" class="mono">VARCHAR(10)</text>
+<text x="548" y="401" font-size="13" font-weight="600" class="">NO</text>
+<rect x="56" y="417" width="554" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="66" y="436" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="436" font-size="16" font-weight="500" class="mono">direccion</text>
+<text x="368" y="436" font-size="15" font-weight="400" class="mono">VARCHAR(200)</text>
+<text x="548" y="436" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="471" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="471" font-size="16" font-weight="500" class="mono">fecha_registro</text>
+<text x="368" y="471" font-size="15" font-weight="400" class="mono">DATE</text>
+<text x="548" y="471" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="516" font-size="13" font-weight="500" class="muted">6 CHECK · UQ: uq_clientes_rut</text>
+<text x="66" y="542" font-size="13" font-weight="500" class="muted">ID AUTO_INCREMENT · fecha asignada en Java</text>
+<rect x="720" y="125" width="672" height="683" rx="8" fill="#ffffff" stroke="#9aaaba"/>
+<rect x="720" y="125" width="672" height="50" rx="8" fill="#e0e9f2" stroke="none"/>
+<text x="738" y="156" font-size="21" font-weight="700" class="">DB02  /  encargos</text>
+<text x="738" y="201" font-size="13" font-weight="700" class="muted">Clave</text>
+<text x="802" y="201" font-size="13" font-weight="700" class="muted">Columna</text>
+<text x="1142" y="201" font-size="13" font-weight="700" class="muted">Tipo SQL</text>
+<text x="1322" y="201" font-size="13" font-weight="700" class="muted">NULL</text>
+<rect x="728" y="207" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="226" font-size="13" font-weight="700" class="muted">PK</text>
+<text x="802" y="226" font-size="16" font-weight="500" class="mono">codigo</text>
+<text x="1142" y="226" font-size="15" font-weight="400" class="mono">CHAR(11)</text>
+<text x="1322" y="226" font-size="13" font-weight="600" class="">NO</text>
+<text x="738" y="261" font-size="13" font-weight="700" class="muted">FK</text>
+<text x="802" y="261" font-size="16" font-weight="500" class="mono">cliente_id</text>
+<text x="1142" y="261" font-size="15" font-weight="400" class="mono">INT</text>
+<text x="1322" y="261" font-size="13" font-weight="600" class="">NO</text>
+<rect x="728" y="277" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="296" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="296" font-size="16" font-weight="500" class="mono">tipo</text>
+<text x="1142" y="296" font-size="15" font-weight="400" class="mono">VARCHAR(11)</text>
+<text x="1322" y="296" font-size="13" font-weight="600" class="">NO</text>
+<text x="738" y="331" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="331" font-size="16" font-weight="500" class="mono">procesador</text>
+<text x="1142" y="331" font-size="15" font-weight="400" class="mono">VARCHAR(100)</text>
+<text x="1322" y="331" font-size="13" font-weight="600" class="">NO</text>
+<rect x="728" y="347" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="366" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="366" font-size="16" font-weight="500" class="mono">ram</text>
+<text x="1142" y="366" font-size="15" font-weight="400" class="mono">SMALLINT</text>
+<text x="1322" y="366" font-size="13" font-weight="600" class="">NO</text>
+<text x="738" y="401" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="401" font-size="16" font-weight="500" class="mono">almacenamiento</text>
+<text x="1142" y="401" font-size="15" font-weight="400" class="mono">SMALLINT</text>
+<text x="1322" y="401" font-size="13" font-weight="600" class="">NO</text>
+<rect x="728" y="417" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="436" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="436" font-size="16" font-weight="500" class="mono">costo_base</text>
+<text x="1142" y="436" font-size="15" font-weight="400" class="mono">BIGINT</text>
+<text x="1322" y="436" font-size="13" font-weight="600" class="">NO</text>
+<text x="738" y="471" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="471" font-size="16" font-weight="500" class="mono">estado</text>
+<text x="1142" y="471" font-size="15" font-weight="400" class="mono">VARCHAR(13)</text>
+<text x="1322" y="471" font-size="13" font-weight="600" class="">NO</text>
+<rect x="728" y="487" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="506" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="506" font-size="16" font-weight="500" class="mono">resolucion</text>
+<text x="1142" y="506" font-size="15" font-weight="400" class="mono">VARCHAR(7)</text>
+<text x="1322" y="506" font-size="13" font-weight="600" class="">SÍ</text>
+<text x="738" y="541" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="541" font-size="16" font-weight="500" class="mono">gama_grafica</text>
+<text x="1142" y="541" font-size="15" font-weight="400" class="mono">VARCHAR(7)</text>
+<text x="1322" y="541" font-size="13" font-weight="600" class="">SÍ</text>
+<rect x="728" y="557" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="576" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="576" font-size="16" font-weight="500" class="mono">carga_trabajo</text>
+<text x="1142" y="576" font-size="15" font-weight="400" class="mono">VARCHAR(19)</text>
+<text x="1322" y="576" font-size="13" font-weight="600" class="">SÍ</text>
+<text x="738" y="611" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="611" font-size="16" font-weight="500" class="mono">memoria_ecc</text>
+<text x="1142" y="611" font-size="15" font-weight="400" class="mono">BOOLEAN</text>
+<text x="1322" y="611" font-size="13" font-weight="600" class="">SÍ</text>
+<rect x="728" y="627" width="656" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="738" y="646" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="646" font-size="16" font-weight="500" class="mono">cantidad_monitores</text>
+<text x="1142" y="646" font-size="15" font-weight="400" class="mono">TINYINT</text>
+<text x="1322" y="646" font-size="13" font-weight="600" class="">SÍ</text>
+<text x="738" y="681" font-size="13" font-weight="700" class="muted">—</text>
+<text x="802" y="681" font-size="16" font-weight="500" class="mono">wifi</text>
+<text x="1142" y="681" font-size="15" font-weight="400" class="mono">BOOLEAN</text>
+<text x="1322" y="681" font-size="13" font-weight="600" class="">SÍ</text>
+<text x="738" y="726" font-size="13" font-weight="500" class="muted">14 CHECK · UQ funcional: RIGHT(codigo, 5)</text>
+<text x="738" y="752" font-size="13" font-weight="500" class="muted">FK cliente_id → clientes.id · DELETE / UPDATE RESTRICT</text>
+<text x="738" y="778" font-size="13" font-weight="500" class="muted">Índice de soporte FK · estado DEFAULT SOLICITADO</text>
+<rect x="48" y="620" width="570" height="237" rx="8" fill="#ffffff" stroke="#9aaaba"/>
+<rect x="48" y="620" width="570" height="50" rx="8" fill="#e0e9f2" stroke="none"/>
+<text x="66" y="651" font-size="21" font-weight="700" class="">DB03  /  secuencias</text>
+<text x="66" y="696" font-size="13" font-weight="700" class="muted">Clave</text>
+<text x="130" y="696" font-size="13" font-weight="700" class="muted">Columna</text>
+<text x="368" y="696" font-size="13" font-weight="700" class="muted">Tipo SQL</text>
+<text x="548" y="696" font-size="13" font-weight="700" class="muted">NULL</text>
+<rect x="56" y="702" width="554" height="29" rx="3" fill="#f3f6f9" stroke="none"/>
+<text x="66" y="721" font-size="13" font-weight="700" class="muted">PK</text>
+<text x="130" y="721" font-size="16" font-weight="500" class="mono">nombre</text>
+<text x="368" y="721" font-size="15" font-weight="400" class="mono">VARCHAR(20)</text>
+<text x="548" y="721" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="756" font-size="13" font-weight="700" class="muted">—</text>
+<text x="130" y="756" font-size="16" font-weight="500" class="mono">ultimo_valor</text>
+<text x="368" y="756" font-size="15" font-weight="400" class="mono">INT</text>
+<text x="548" y="756" font-size="13" font-weight="600" class="">NO</text>
+<text x="66" y="801" font-size="13" font-weight="500" class="muted">2 CHECK · fila inicial ENCARGOS / 0</text>
+<text x="66" y="827" font-size="13" font-weight="500" class="muted">Contador bloqueado e incrementado en la misma transacción</text>
+<path d="M618 226 H664 V261 H720" stroke="#526477" stroke-width="2" fill="none" />
+<path d="M630 218 V234 M636 218 V234 M706 253 L720 261 L706 269" stroke="#526477" stroke-width="2" fill="none" />
+<text x="641" y="217" font-size="14" font-weight="700" class="">1</text>
+<text x="673" y="251" font-size="13" font-weight="700" class="">0..N</text>
+<path d="M618 736 H669 V785 H720" stroke="#a56b28" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<text x="631" y="725" font-size="12" font-weight="600" class="muted">operativa</text>
+<text x="48" y="956" font-size="17" font-weight="500" class="">PK: primaria  •  FK: foránea  •  UQ: única  •  NULL: inaplicable cuando corresponde</text>
+<text x="48" y="987" font-size="17" font-weight="600" class="">3 tablas / 24 columnas explícitas / 22 CHECK / 3 PK / 1 FK / 2 mecanismos únicos adicionales</text>
+<text x="48" y="1018" font-size="15" font-weight="400" class="muted">P01 y variantes R/I pendientes. Línea discontinua: dependencia operativa, no clave foránea.</text>
+</svg>
