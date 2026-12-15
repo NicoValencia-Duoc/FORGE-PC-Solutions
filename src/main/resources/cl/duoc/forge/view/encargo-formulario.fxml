@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.forge.controller.EncargoFormularioController"
+            prefWidth="760" prefHeight="700" stylesheets="@../css/forge.css">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <top>
+        <Label fx:id="lblTitulo" text="Nuevo encargo" styleClass="titulo">
+            <BorderPane.margin><Insets bottom="12"/></BorderPane.margin>
+        </Label>
+    </top>
+    <!-- El desplazamiento conserva accesibles todos los campos. -->
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <content>
+                <VBox spacing="12">
+                    <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+                    <!-- Atributos compartidos por los tres subtipos. -->
+                    <GridPane hgap="8" vgap="8">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="130" prefWidth="150"/>
+                            <ColumnConstraints hgrow="ALWAYS" fillWidth="true"/>
+                        </columnConstraints>
+                        <Label text="Código:" GridPane.rowIndex="0"/>
+                        <TextField fx:id="txtCodigo" editable="false" text="Asignación automática" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                        <Label text="Cliente:" GridPane.rowIndex="1"/>
+                        <HBox spacing="8" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                            <ComboBox fx:id="cmbCliente" editable="false" promptText="Seleccione cliente"
+                                      maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+                            <Button fx:id="btnNuevoCliente" text="Nuevo cliente" onAction="#nuevoCliente" disable="true"/>
+                        </HBox>
+                        <Label text="Tipo:" GridPane.rowIndex="2"/>
+                        <ComboBox fx:id="cmbTipo" editable="false" maxWidth="Infinity" promptText="Seleccione tipo" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                        <Label text="Procesador:" GridPane.rowIndex="3"/>
+                        <TextField fx:id="txtProcesador" promptText="Procesador" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                        <Label text="RAM:" GridPane.rowIndex="4"/>
+                        <ComboBox fx:id="cmbRam" editable="false" maxWidth="Infinity" promptText="Capacidad (GB)" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                        <Label text="Almacenamiento:" GridPane.rowIndex="5"/>
+                        <ComboBox fx:id="cmbAlmacenamiento" editable="false" maxWidth="Infinity" promptText="Capacidad (GB)" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+                        <Label text="Costo base (CLP):" GridPane.rowIndex="6"/>
+                        <TextField fx:id="txtCostoBase" promptText="Sin separadores de miles" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+                        <Label text="Estado:" GridPane.rowIndex="7"/>
+                        <ComboBox fx:id="cmbEstado" editable="false" maxWidth="Infinity" promptText="Solicitado" disable="true" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+                    </GridPane>
+                    <Separator/>
+                    <!-- El controlador habilita solo el panel del subtipo seleccionado. -->
+                    <GridPane hgap="8" vgap="8" fx:id="pnlGaming" visible="false" managed="false" disable="true">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="130" prefWidth="150"/>
+                            <ColumnConstraints hgrow="ALWAYS" fillWidth="true"/>
+                        </columnConstraints>
+                        <Label text="Datos específicos — Gaming" styleClass="subtitulo" GridPane.columnSpan="2"/>
+                        <Label text="Resolución:" GridPane.rowIndex="1"/>
+                        <ComboBox fx:id="cmbResolucion" editable="false" maxWidth="Infinity" promptText="Seleccione resolución" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <Label text="Gama gráfica:" GridPane.rowIndex="2"/>
+                        <ComboBox fx:id="cmbGamaGrafica" editable="false" maxWidth="Infinity" promptText="Seleccione gama" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                    </GridPane>
+                    <GridPane hgap="8" vgap="8" fx:id="pnlWorkstation" visible="false" managed="false" disable="true">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="130" prefWidth="150"/>
+                            <ColumnConstraints hgrow="ALWAYS" fillWidth="true"/>
+                        </columnConstraints>
+                        <Label text="Datos específicos — Workstation" styleClass="subtitulo" GridPane.columnSpan="2"/>
+                        <Label text="Carga de trabajo:" GridPane.rowIndex="1"/>
+                        <ComboBox fx:id="cmbCargaTrabajo" editable="false" maxWidth="Infinity" promptText="Seleccione carga de trabajo" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <Label text="Memoria ECC:" GridPane.rowIndex="2"/>
+                        <CheckBox fx:id="chkMemoriaECC" text="Sí" selected="false" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                    </GridPane>
+                    <GridPane hgap="8" vgap="8" fx:id="pnlOffice" visible="false" managed="false" disable="true">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="130" prefWidth="150"/>
+                            <ColumnConstraints hgrow="ALWAYS" fillWidth="true"/>
+                        </columnConstraints>
+                        <Label text="Datos específicos — Office" styleClass="subtitulo" GridPane.columnSpan="2"/>
+                        <Label text="Cantidad de monitores:" GridPane.rowIndex="1"/>
+                        <ComboBox fx:id="cmbCantidadMonitores" editable="false" maxWidth="Infinity" promptText="Seleccione cantidad" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <Label text="Wi-Fi:" GridPane.rowIndex="2"/>
+                        <CheckBox fx:id="chkWifi" text="Sí" selected="false" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                    </GridPane>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <!-- Las acciones permanecen fuera del contenido desplazable. -->
+    <bottom>
+        <VBox spacing="8">
+            <BorderPane.margin><Insets top="12"/></BorderPane.margin>
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <Label text="Precio calculado (CLP):"/>
+                <Label fx:id="lblPrecio" text="—" styleClass="subtitulo"/>
+            </HBox>
+            <HBox spacing="8" alignment="CENTER_RIGHT">
+                <Button fx:id="btnCancelar" text="Cancelar" onAction="#cancelar" cancelButton="true"/>
+                <Button fx:id="btnGuardar" text="Registrar" onAction="#guardarEncargo" disable="true" defaultButton="true"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>

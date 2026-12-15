@@ -1,0 +1,144 @@
+/* Modena conserva sus controles y geometría predeterminados. */
+.root, .dialog-pane {
+    -fx-base: #1B2025;
+    -fx-background: #101316;
+    -fx-control-inner-background: #12181C;
+    -fx-control-inner-background-alt: #1B2025;
+    -fx-accent: #31B6A0;
+    -fx-focus-color: #6EE7D3;
+    -fx-faint-focus-color: rgba(110, 231, 211, 0.13);
+    -fx-light-text-color: #E6EEF1;
+    -fx-mid-text-color: #A0B2BC;
+    -fx-dark-text-color: #101316;
+    -fx-text-background-color: #E6EEF1;
+    -fx-selection-bar: #203C38;
+    -fx-selection-bar-non-focused: #203C38;
+    -fx-selection-bar-text: #E6EEF1;
+    -fx-box-border: #61777E;
+}
+
+/* Jerarquía mínima para títulos y secciones. */
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-font-weight: bold;
+}
+
+/* Mensajes de validación, si el controlador los necesita. */
+.mensaje-error {
+    -fx-text-fill: #FCA5A5;
+}
+
+/* 11.04.01 R00: contraste explícito, sin cambiar geometría ni acciones. */
+.label, .check-box {
+    -fx-text-fill: #E6EEF1;
+}
+
+/* DF11-01/02/03/05: texto, sugerencias y selección son independientes. */
+.text-input {
+    -fx-text-fill: #E6EEF1;
+    -fx-prompt-text-fill: #A0B2BC;
+    -fx-highlight-fill: #203C38;
+    -fx-highlight-text-fill: #E6EEF1;
+}
+.text-field, .text-area, .combo-box-base {
+    -fx-background-color: #12181C;
+    -fx-background-insets: 0;
+    -fx-border-color: #61777E;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+.text-area .content {
+    -fx-background-color: #12181C;
+    -fx-background-insets: 0;
+}
+.text-field:readonly, .text-area:readonly,
+.text-area:readonly .content {
+    -fx-background-color: #1B2025;
+}
+.text-field:focused, .text-area:focused, .combo-box-base:focused {
+    -fx-border-color: #6EE7D3;
+}
+.combo-box > .list-cell {
+    -fx-text-fill: #E6EEF1;
+    -fx-background-color: transparent;
+}
+.combo-box > .list-cell:empty {
+    -fx-text-fill: #A0B2BC;
+}
+.combo-box-base > .arrow-button > .arrow {
+    -fx-background-color: #A0B2BC;
+}
+.combo-box-popup > .list-view, .combo-box-popup .list-cell {
+    -fx-background-color: #12181C;
+    -fx-text-fill: #E6EEF1;
+}
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #203C38;
+    -fx-text-fill: #E6EEF1;
+}
+
+/* DF11-04: texto oscuro solamente sobre el acento claro. */
+.button {
+    -fx-background-color: #29343C;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+    -fx-border-color: #61777E;
+    -fx-text-fill: #E6EEF1;
+}
+.button:hover {
+    -fx-background-color: #35454F;
+}
+.button:armed {
+    -fx-background-color: #203C38;
+}
+.button:default {
+    -fx-background-color: #31B6A0;
+    -fx-text-fill: #101316;
+    -fx-border-color: #31B6A0;
+}
+.button:default:hover {
+    -fx-background-color: #6EE7D3;
+}
+.button:default:armed {
+    -fx-background-color: #2AA794;
+}
+.button:focused, .button:default:focused {
+    -fx-border-color: #6EE7D3;
+}
+/* Deshabilitado no significa ilegible: tono neutro, sin acento. */
+.button:disabled, .button:default:disabled,
+.text-field:disabled, .text-area:disabled, .combo-box-base:disabled {
+    -fx-opacity: 1;
+    -fx-background-color: #273238;
+    -fx-border-color: #46565E;
+    -fx-text-fill: #A0B2BC;
+}
+.text-field:disabled, .text-area:disabled {
+    -fx-prompt-text-fill: #A0B2BC;
+}
+.text-area:disabled .content {
+    -fx-background-color: #273238;
+}
+.combo-box:disabled > .list-cell {
+    -fx-text-fill: #A0B2BC;
+}
+
+/* Etiquetas, filas y diálogos mantienen superficies oscuras legibles. */
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #1B2025;
+}
+.table-row-cell:filled:even { -fx-background-color: #12181C; }
+.table-row-cell:filled:odd { -fx-background-color: #1B2025; }
+.table-row-cell:filled:selected { -fx-background-color: #203C38; }
+.table-cell { -fx-text-fill: #E6EEF1; }
+.dialog-pane, .dialog-pane > .header-panel {
+    -fx-background-color: #101316;
+}
+/* Mantener la prioridad de los mensajes de error sobre .label. */
+.label.mensaje-error { -fx-text-fill: #FCA5A5; }
