@@ -1,4 +1,4 @@
-# FORGE 07.08 R00 — Normalización
+# FORGE — Normalización
 
 Dictamen ratificado en 07.07: conservar ER01, bajo las dependencias funcionales declaradas y el tratamiento práctico de NULL en SQL.
 
