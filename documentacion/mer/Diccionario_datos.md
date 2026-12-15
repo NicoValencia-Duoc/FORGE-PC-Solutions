@@ -1,4 +1,4 @@
-# FORGE 07.08 R00 — Diccionario de datos
+# FORGE — Diccionario de datos
 
 Candidatura a ratificación. Base `forge_pc_solutions`; InnoDB; utf8mb4 / utf8mb4_0900_ai_ci. Identificadores textuales (codigo, rut, nombre de secuencia) y enumeraciones: ASCII / ascii_bin; comprobaciones categóricas exactas. Teléfono restringido a dígitos ASCII. Modo estricto, claves foráneas y CHECK activos.
 
