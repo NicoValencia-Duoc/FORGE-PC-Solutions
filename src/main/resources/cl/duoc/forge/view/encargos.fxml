@@ -13,7 +13,8 @@
     <top>
         <VBox spacing="8">
             <BorderPane.margin><Insets bottom="12"/></BorderPane.margin>
-            <Label text="Gestión de encargos" styleClass="titulo"/>
+            <!-- I1: identidad del negocio; el estilo titulo se define en forge.css. -->
+            <Label text="FORGE · PC Solutions | Gestión de encargos" styleClass="titulo"/>
             <HBox spacing="8" alignment="CENTER_LEFT">
                 <Label text="Buscar:"/>
                 <TextField fx:id="txtBuscar" HBox.hgrow="ALWAYS"

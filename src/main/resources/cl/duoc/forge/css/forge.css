@@ -142,3 +142,6 @@
 }
 /* Mantener la prioridad de los mensajes de error sobre .label. */
 .label.mensaje-error { -fx-text-fill: #FCA5A5; }
+
+/* I1: acento tecnológico del encabezado, sin cambiar la paleta Carbon Alloy. */
+.label.titulo { -fx-text-fill: #6EE7D3; }
