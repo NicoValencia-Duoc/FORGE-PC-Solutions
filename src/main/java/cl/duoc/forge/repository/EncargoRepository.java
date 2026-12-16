@@ -26,6 +26,8 @@ public final class EncargoRepository {
         return TransaccionesRepository.escribir(conexionBD, secuenciaDAO, "REGISTRAR_ENCARGO", (conexion, ultimo) -> {
             validarDisponibilidadCorrelativo(ultimo);
             Cliente cliente = resolverClienteRegistro(conexion, encargo.getCliente());
+            // R2: contar dentro del bloqueo global de escritura, antes de consumir el correlativo.
+            ReglaLimiteCliente.validarNuevoVinculo(encargoDAO.listarPorCliente(conexion, cliente.getId()));
             secuenciaDAO.incrementar(conexion, ultimo);
             String codigo = construirCodigo(encargo.getTipo(), ultimo + 1);
             Encargo nuevo = reconstruirConIdentidad(encargo, codigo, cliente);
@@ -91,6 +93,10 @@ public final class EncargoRepository {
                     new DatosReconciliacion("ACTUALIZAR_ENCARGO", encargo.getCodigo(), encargo.getCliente().getId(), null, datos));
             validarCambioTipo(vigente.get(), encargo);
             Cliente cliente = recuperarClienteExistente(conexion, encargo.getCliente().getId());
+            // R2: una reasignación agrega un vínculo al cliente de destino; editar sin reasignar no.
+            if (vigente.get().getCliente().getId() != cliente.getId()) {
+                ReglaLimiteCliente.validarNuevoVinculo(encargoDAO.listarPorCliente(conexion, cliente.getId()));
+            }
             Encargo copia = reconstruirConIdentidad(encargo, encargo.getCodigo(), cliente);
             return new ResultadoEscritura<>(encargoDAO.actualizar(conexion, copia),
                     new DatosReconciliacion("ACTUALIZAR_ENCARGO", copia.getCodigo(), cliente.getId(), cliente.getRut(), datos));

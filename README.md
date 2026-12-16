@@ -99,13 +99,13 @@ Todo nuevo encargo se registrará inicialmente en el estado Solicitado.
 
 ## 8\. Límites y capacidades para las variantes
 
-Los siguientes límites forman parte de la definición del caso y se aplican según la variante asignada por el docente.
+Los siguientes límites forman parte de la definición del caso. La regla seleccionada es **R2**; R3 se conserva como antecedente de la ficha y no está activa.
 
-### R2 — Límite por entidad relacionada
+### R2 — Límite por entidad relacionada (seleccionada)
 
 Cada cliente podrá tener un máximo de 5 encargos asociados, independientemente de su tipo o estado.
 
-### R3 — Capacidad por tipo
+### R3 — Capacidad por tipo (no seleccionada)
 
 |Tipo de encargo|Capacidad máxima|
 |-|-:|
@@ -134,18 +134,27 @@ La aplicación utiliza el patrón Modelo-Vista-Controlador (MVC) y los patrones 
 
 1. Clonar el repositorio y abrir el proyecto en IntelliJ IDEA.
 2. Configurar Java 21 como JDK y sincronizar Maven.
-3. Ejecutar el script `database/01\_schema.sql` en MySQL.
+3. Ejecutar el script `database/01_schema.sql` en MySQL.
 4. Configurar una cuenta MySQL autorizada para acceder a la base de datos, con los permisos necesarios y una conexión TLS disponible.
 5. Configurar las variables de entorno de conexión.
 6. Desde la carpeta que contiene `pom.xml`, ejecutar los comandos de Maven indicados a continuación.
 
 |Variable de entorno|Valor|
 |-|-|
-|`FORGE\_DB\_HOST`|localhost|
-|`FORGE\_DB\_PORT`|3306|
-|`FORGE\_DB\_NAME`|forge\_pc\_solutions|
-|`FORGE\_DB\_USER`|Usuario autorizado de MySQL|
-|`FORGE\_DB\_PASSWORD`|Contraseña del usuario|
+|`FORGE_DB_HOST`|localhost|
+|`FORGE_DB_PORT`|3306|
+|`FORGE_DB_NAME`|forge_pc_solutions|
+|`FORGE_DB_USER`|Usuario autorizado de MySQL|
+|`FORGE_DB_PASSWORD`|Contraseña del usuario|
 
+```powershell
+mvn clean compile
+mvn javafx:run
+```
 
+## 12. Variantes seleccionadas
 
+- **R2 — Límite por entidad relacionada:** máximo cinco encargos asociados por cliente, incluidos los entregados. La regla se comprueba al registrar y al reasignar a otro cliente, dentro de la transacción. Una edición que conserva el cliente no consume otro cupo.
+- **I1 — Tema acorde al contexto:** identidad visual Carbon Alloy, con tonos carbón, acentos turquesa y encabezado FORGE · PC Solutions. Se utiliza la hoja de estilos compartida `forge.css`.
+
+No se activan las otras variantes. Las credenciales de MySQL deben mantenerse fuera del repositorio.
